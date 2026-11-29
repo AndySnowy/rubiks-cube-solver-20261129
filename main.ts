@@ -1,6 +1,6 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
-// Two-phase Rubik's cube solver: three axes, node-budgeted search.
+// Two-phase Rubik's cube solver: three axes, 1,500,000-node budget, solver eval-packaged below.
 const { mkdirSync, readdirSync, readFileSync, writeFileSync } = fs;
 const { join } = path;
 const S = `
